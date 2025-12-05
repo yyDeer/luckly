@@ -9,7 +9,6 @@ import org.springframework.web.bind.annotation.ResponseBody;
 /**
  * @Description
  * @Author sunqiyue
- * @Date 2021/6/18
  */
 @ControllerAdvice
 public class ExceptionHandle {

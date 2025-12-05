@@ -12,7 +12,6 @@ import java.util.Date;
 /**
  * @Description
  * @Author sunqiyue
- * @Date 2021/6/16
  */
 @Entity
 public class Luckymoney {

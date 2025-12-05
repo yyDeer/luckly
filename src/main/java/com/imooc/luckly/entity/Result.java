@@ -3,7 +3,6 @@ package com.imooc.luckly.entity;
 /**
  * @Description
  * @Author sunqiyue
- * @Date 2021/6/18
  */
 public class Result {
 

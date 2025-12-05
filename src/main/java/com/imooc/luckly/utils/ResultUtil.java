@@ -5,7 +5,6 @@ import com.imooc.luckly.entity.Result;
 /**
  * @Description
  * @Author sunqiyue
- * @Date 2021/6/18
  */
 public class ResultUtil {
 

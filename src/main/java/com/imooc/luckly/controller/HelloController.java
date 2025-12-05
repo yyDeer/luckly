@@ -8,7 +8,6 @@ import org.springframework.web.bind.annotation.*;
 /**
  * @Description
  * @Author sunqiyue
- * @Date 2021/6/16
  */
 @RestController
 public class HelloController {

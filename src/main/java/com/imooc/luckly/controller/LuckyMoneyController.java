@@ -24,7 +24,6 @@ import java.util.*;
 /**
  * @Description
  * @Author sunqiyue
- * @Date 2021/6/16
  */
 @RestController
 @RequestMapping("/luckyMoney")
