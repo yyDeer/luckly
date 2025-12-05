@@ -1,0 +1,11 @@
+server:
+  port: 8081
+  servlet:
+    context-path: /lucky
+
+
+
+limit :
+  min: 1
+  max: 1000
+  desc: 最小值:${limit.min},最大值:${limit.max}。
